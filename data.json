@@ -901,7 +901,7 @@
     "recur_type": "",
     "recur_value": "",
     "recur_note": "",
-    "progress": "",
+    "progress": "收集中，预计12月份完成",
     "submit_url": "",
     "status": "未完成",
     "livox_confirm": "未完成",
@@ -909,8 +909,8 @@
     "status_done_at": "",
     "created_by_email": "songzhiyu@livoxtech.com",
     "created_by": "Nathan.song",
-    "updated_at": "2026-11-18 13:31",
-    "updated_by": "Nathan.song"
+    "updated_at": "2026-11-30 08:48",
+    "updated_by": "杨朔"
   },
   {
     "id": 40,
