@@ -813,8 +813,11 @@ def api_public_update(row_id):
         idx  = next((i for i, r in enumerate(rows) if str(r.get('id')) == str(row_id)), None)
         if idx is None: abort(404)
         row = rows[idx]
-        if sess['role'] == 'editor' and (row.get('created_by_email') or '').strip().lower() != sess['email']:
-            abort(403)   # 录入员只能填写/修改自己录入的待办
+        if sess['role'] == 'editor':
+            is_creator = (row.get('created_by_email') or '').strip().lower() == sess['email']
+            is_resp = sess['name'] in [p.strip() for p in re.split(r'[&/、,，]', row.get('person', '')) if p.strip()]
+            if not is_creator and not is_resp:
+                abort(403)   # 录入员可填写自己录入的、或责任人是自己的待办
         row.update(allowed)
         row['updated_at'] = datetime.now().strftime('%Y-%m-%d %H:%M')
         row['updated_by'] = caller
