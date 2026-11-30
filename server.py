@@ -205,13 +205,11 @@ def can_add_task(sess):
     return bool(sess) and sess.get('role') in ('admin', 'editor')
 
 def can_edit_row(sess, row):
-    """管理员可改全部；录入员只能改自己录入的；普通责任人只能改自己负责的"""
+    """管理员可改全部；录入员可编辑所有待办；普通责任人只能改自己负责的"""
     if not sess:
         return False
-    if sess.get('role') == 'admin':
+    if sess.get('role') in ('admin', 'editor'):
         return True
-    if sess.get('role') == 'editor':
-        return (row.get('created_by_email') or '').strip().lower() == sess.get('email')
     persons = [p.strip() for p in re.split(r'[&/、,，]', row.get('person', '')) if p.strip()]
     return sess.get('name') in persons
 
@@ -813,11 +811,6 @@ def api_public_update(row_id):
         idx  = next((i for i, r in enumerate(rows) if str(r.get('id')) == str(row_id)), None)
         if idx is None: abort(404)
         row = rows[idx]
-        if sess['role'] == 'editor':
-            is_creator = (row.get('created_by_email') or '').strip().lower() == sess['email']
-            is_resp = sess['name'] in [p.strip() for p in re.split(r'[&/、,，]', row.get('person', '')) if p.strip()]
-            if not is_creator and not is_resp:
-                abort(403)   # 录入员可填写自己录入的、或责任人是自己的待办
         row.update(allowed)
         row['updated_at'] = datetime.now().strftime('%Y-%m-%d %H:%M')
         row['updated_by'] = caller
@@ -915,13 +908,21 @@ def api_add():
 
 @app.route('/api/delete/<int:row_id>', methods=['DELETE'])
 def api_delete(row_id):
-    if not is_admin(request): abort(403)
-    caller = get_caller(request)
+    sess = require_session(request)
+    caller = sess['name']
     with _lock:
         rows = read_data()
         idx  = next((i for i, r in enumerate(rows) if str(r.get('id')) == str(row_id)), None)
         if idx is None: abort(404)
-        item_name = rows[idx].get('item', '')[:20]
+        row = rows[idx]
+        if sess['role'] == 'admin':
+            pass
+        elif sess['role'] == 'editor':
+            if (row.get('created_by_email') or '').strip().lower() != sess['email']:
+                abort(403)   # 录入员只能删除自己新建的待办
+        else:
+            abort(403)
+        item_name = row.get('item', '')[:20]
         rows.pop(idx)
         write_data(rows)
     add_log(caller, '删除事项', row_id, item_name)

@@ -823,15 +823,9 @@ function renderDetail() {
            '<button class="bd" onclick="delRow('+row.id+')">🗑</button>'+
            '<br><button class="bpub" style="margin-top:3px" onclick="openPublic('+row.id+')">✏ 填写</button>';
     } else if (S.role==='editor') {
-      var isResp = ps(row.person).indexOf(S.name) >= 0;
-      if (mineCreated) {
-        eb = '<button class="be" onclick="openEdit('+row.id+')">✏ 编辑</button>'+
-             '<br><button class="bpub" style="margin-top:3px" onclick="openPublic('+row.id+')">✏ 填写</button>';
-      } else if (isResp) {
-        eb = '<button class="bpub" onclick="openPublic('+row.id+')">✏ 填写</button>';
-      } else {
-        eb = '<span style="color:#bbb;font-size:11px">仅可填写本人负责或录入的待办</span>';
-      }
+      eb = '<button class="be" onclick="openEdit('+row.id+')">✏ 编辑</button>'+
+           (mineCreated ? '<button class="bd" onclick="delRow('+row.id+')">🗑</button>' : '')+
+           '<br><button class="bpub" style="margin-top:3px" onclick="openPublic('+row.id+')">✏ 填写</button>';
     }
     var progressCell = '<div class="ptxt">'+(row.progress||'<span style="color:#bbb">暂无进展</span>')+'</div>'+
       (row.updated_at?'<div class="umeta">'+row.updated_at+(row.updated_by?' by '+row.updated_by:'')+'</div>':'');
