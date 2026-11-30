@@ -1478,5 +1478,13 @@
     "item_id": null,
     "item_name": null,
     "detail": "通知2人，成功2"
+  },
+  {
+    "time": "2026-11-30 03:07:43",
+    "operator": "Dandy.chen",
+    "action": "编辑事项",
+    "item_id": 23,
+    "item_name": "27年BP制定全量客户预测",
+    "detail": "进展:；状态→完成；Livox确认→完成；责任人→周培云；优先级→高"
   }
 ]
