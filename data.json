@@ -1026,15 +1026,15 @@
     "recur_type": "",
     "recur_value": "",
     "recur_note": "",
-    "progress": "",
+    "progress": "已约时间，华睿周三上午，迦智周三下午",
     "submit_url": "",
-    "status": "未完成",
+    "status": "完成",
     "livox_confirm": "未完成",
     "completed_at": "",
-    "status_done_at": "",
+    "status_done_at": "2026-12-02 07:37",
     "created_by_email": "lijp@ronwelltech.com",
     "created_by": "李建萍",
-    "updated_at": "2026-11-27 07:04",
-    "updated_by": "李建萍"
+    "updated_at": "2026-12-02 07:37",
+    "updated_by": "赵云飞"
   }
 ]
