@@ -1558,5 +1558,13 @@
     "item_id": 44,
     "item_name": "约访华睿等客户沟通360L测试问题",
     "detail": "进展:已约时间，华睿12月9日（周三）上午，迦智周三下午"
+  },
+  {
+    "time": "2026-12-03 11:08:03",
+    "operator": "系统",
+    "action": "发送DDL提醒",
+    "item_id": null,
+    "item_name": null,
+    "detail": "通知2人，成功2"
   }
 ]
