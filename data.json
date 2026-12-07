@@ -1036,5 +1036,30 @@
     "created_by": "李建萍",
     "updated_at": "2026-12-02 07:37",
     "updated_by": "赵云飞"
+  },
+  {
+    "id": 45,
+    "date": "2026-12-07",
+    "item": "同品牌阶梯报价指导，提供阶梯报价",
+    "submit": "",
+    "ddl": "2026-12-12",
+    "initiator": "Aileen",
+    "person": "Dandy",
+    "livox": "",
+    "priority": "中",
+    "recurring": false,
+    "recur_type": "",
+    "recur_value": "",
+    "recur_note": "",
+    "progress": "",
+    "submit_url": "",
+    "status": "未完成",
+    "livox_confirm": "未完成",
+    "completed_at": "",
+    "status_done_at": "",
+    "created_by_email": "lijp@ronwelltech.com",
+    "created_by": "李建萍",
+    "updated_at": "2026-12-07 02:51",
+    "updated_by": "李建萍"
   }
 ]
