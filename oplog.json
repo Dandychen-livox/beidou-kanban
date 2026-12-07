@@ -1606,5 +1606,13 @@
     "item_id": null,
     "item_name": null,
     "detail": "yangshuo@ronwelltech.com"
+  },
+  {
+    "time": "2026-12-07 02:51:32",
+    "operator": "李建萍",
+    "action": "新增事项",
+    "item_id": 45,
+    "item_name": "同品牌阶梯报价指导，提供阶梯报价",
+    "detail": ""
   }
 ]
