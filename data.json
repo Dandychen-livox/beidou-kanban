@@ -1029,13 +1029,13 @@
     "progress": "已约时间，华睿12月9日（周三）上午，迦智周三下午",
     "submit_url": "",
     "status": "完成",
-    "livox_confirm": "未完成",
-    "completed_at": "",
+    "livox_confirm": "完成",
+    "completed_at": "2026-12-11 02:05",
     "status_done_at": "2026-12-02 07:37",
     "created_by_email": "lijp@ronwelltech.com",
     "created_by": "李建萍",
-    "updated_at": "2026-12-02 07:37",
-    "updated_by": "赵云飞"
+    "updated_at": "2026-12-11 02:05",
+    "updated_by": "Dandy.chen"
   },
   {
     "id": 45,
