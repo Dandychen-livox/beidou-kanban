@@ -1061,5 +1061,30 @@
     "created_by": "李建萍",
     "updated_at": "2026-12-07 02:51",
     "updated_by": "李建萍"
+  },
+  {
+    "id": 46,
+    "date": "2026-12-11",
+    "item": "Mid70客户信息收集",
+    "submit": "Mid70客户信息、待交付与追加订单、换型计划、售后服务条款",
+    "ddl": "2026-12-14",
+    "initiator": "Karson",
+    "person": "周培云",
+    "livox": "Karson",
+    "priority": "中",
+    "recurring": false,
+    "recur_type": "",
+    "recur_value": "",
+    "recur_note": "",
+    "progress": "",
+    "submit_url": "",
+    "status": "未完成",
+    "livox_confirm": "未完成",
+    "completed_at": "",
+    "status_done_at": "",
+    "created_by_email": "karson.chen@livoxtech.com",
+    "created_by": "Karson.chen",
+    "updated_at": "2026-12-11 10:04",
+    "updated_by": "Karson.chen"
   }
 ]
