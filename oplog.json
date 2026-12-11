@@ -1646,5 +1646,13 @@
     "item_id": null,
     "item_name": null,
     "detail": "xiaodanchen@livoxtech.com（管理员）"
+  },
+  {
+    "time": "2026-12-11 02:05:29",
+    "operator": "Dandy.chen",
+    "action": "编辑事项",
+    "item_id": 44,
+    "item_name": "约访华睿等客户沟通360L测试问题",
+    "detail": "进展:已约时间，华睿12月9日（周三）上午，迦智周三下午；状态→完成；Livox确认→完成；责任人→赵云飞；优先级→中"
   }
 ]
