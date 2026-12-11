@@ -1662,5 +1662,13 @@
     "item_id": 43,
     "item_name": "Mid-360S降本需求收集",
     "detail": "进展:；状态→完成；Livox确认→完成；责任人→周培云；优先级→中"
+  },
+  {
+    "time": "2026-12-11 02:27:17",
+    "operator": "系统",
+    "action": "发送DDL提醒",
+    "item_id": null,
+    "item_name": null,
+    "detail": "通知2人，成功2"
   }
 ]
