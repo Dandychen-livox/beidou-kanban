@@ -1670,5 +1670,13 @@
     "item_id": null,
     "item_name": null,
     "detail": "通知2人，成功2"
+  },
+  {
+    "time": "2026-12-11 10:04:41",
+    "operator": "Karson.chen",
+    "action": "新增事项",
+    "item_id": 46,
+    "item_name": "Mid70客户信息收集",
+    "detail": ""
   }
 ]
