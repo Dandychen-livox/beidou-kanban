@@ -1678,5 +1678,13 @@
     "item_id": 46,
     "item_name": "Mid70客户信息收集",
     "detail": ""
+  },
+  {
+    "time": "2026-12-12 02:19:22",
+    "operator": "系统",
+    "action": "发送DDL提醒",
+    "item_id": null,
+    "item_name": null,
+    "detail": "通知2人，成功2"
   }
 ]
