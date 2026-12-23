@@ -1782,5 +1782,13 @@
     "item_id": null,
     "item_name": null,
     "detail": "通知3人，成功0；发送失败:杨朔/周培云/Dandy"
+  },
+  {
+    "time": "2026-12-23 16:25:59",
+    "operator": "系统",
+    "action": "发送DDL提醒",
+    "item_id": null,
+    "item_name": null,
+    "detail": "通知3人，成功0；发送失败:杨朔/周培云/Dandy"
   }
 ]
