@@ -1822,5 +1822,13 @@
     "item_id": 46,
     "item_name": "Mid70客户信息收集",
     "detail": "进展:已提供相关表格；状态→完成；Livox确认→完成；责任人→周培云；优先级→中"
+  },
+  {
+    "time": "2026-12-25 05:42:30",
+    "operator": "李建萍",
+    "action": "登录",
+    "item_id": null,
+    "item_name": null,
+    "detail": "lijp@ronwelltech.com（录入员）"
   }
 ]
