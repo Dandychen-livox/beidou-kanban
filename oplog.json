@@ -1846,5 +1846,13 @@
     "item_id": 25,
     "item_name": "上海华翔冲突复核发起确认",
     "detail": "进展:已完成；状态→完成"
+  },
+  {
+    "time": "2026-12-25 16:23:13",
+    "operator": "系统",
+    "action": "发送DDL提醒",
+    "item_id": null,
+    "item_name": null,
+    "detail": "通知2人，成功0；发送失败:杨朔/周培云"
   }
 ]
