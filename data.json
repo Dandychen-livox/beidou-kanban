@@ -953,13 +953,13 @@
     "recur_note": "",
     "progress": "",
     "submit_url": "",
-    "status": "未完成",
-    "livox_confirm": "未完成",
-    "completed_at": "",
-    "status_done_at": "",
+    "status": "完成",
+    "livox_confirm": "完成",
+    "completed_at": "2026-12-25 01:43",
+    "status_done_at": "2026-12-25 01:43",
     "created_by_email": "xiaodanchen@livoxtech.com",
     "created_by": "Dandy.chen",
-    "updated_at": "2026-11-27 01:59",
+    "updated_at": "2026-12-25 01:43",
     "updated_by": "Dandy.chen"
   },
   {
