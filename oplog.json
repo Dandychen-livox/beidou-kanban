@@ -1830,5 +1830,13 @@
     "item_id": null,
     "item_name": null,
     "detail": "lijp@ronwelltech.com（录入员）"
+  },
+  {
+    "time": "2026-12-25 06:42:55",
+    "operator": "李建萍",
+    "action": "新增事项",
+    "item_id": 47,
+    "item_name": "伽智、小苏提供具体优化时间；上游提供内部",
+    "detail": ""
   }
 ]
