@@ -1076,15 +1076,15 @@
     "recur_type": "",
     "recur_value": "",
     "recur_note": "",
-    "progress": "",
+    "progress": "已提供相关表格",
     "submit_url": "",
-    "status": "未完成",
-    "livox_confirm": "未完成",
-    "completed_at": "",
-    "status_done_at": "",
+    "status": "完成",
+    "livox_confirm": "完成",
+    "completed_at": "2026-12-25 03:00",
+    "status_done_at": "2026-12-25 03:00",
     "created_by_email": "karson.chen@livoxtech.com",
     "created_by": "Karson.chen",
-    "updated_at": "2026-12-11 10:04",
+    "updated_at": "2026-12-25 03:00",
     "updated_by": "Karson.chen"
   }
 ]
